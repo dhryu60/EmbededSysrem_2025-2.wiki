@@ -4,6 +4,8 @@
 \*\*리눅스(Linux)\*\*는 유닉스 계열의 오픈 소스 운영체제입니다. 1991년 핀란드의 리누스 토발즈(Linus Torvalds)가 개인적으로 개발한 \*\*리눅스 커널(Linux Kernel)\*\*에서 시작되었죠. 이 커널에 GNU 프로젝트의 다양한 소프트웨어들이 결합되어 지금의 리눅스가 탄생했습니다.
 
 [리누스 토발즈의 _리눅스_ 그냥 재미로_ _ 네이버 블로그.pdf](https://github.com/user-attachments/files/22324951/_._._._.pdf)   
+
+리눅스 이야기: 리누스 토발즈의 어린시절   
 https://joone.net/2018/09/27/26-%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%9D%B4%EC%95%BC%EA%B8%B0-%EB%A6%AC%EB%88%84%EC%8A%A4-%ED%86%A0%EB%B0%9C%EC%A6%88%EC%9D%98-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%A0%88/
 
 
