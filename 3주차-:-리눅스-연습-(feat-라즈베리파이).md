@@ -31,7 +31,9 @@ https://joone.net/2018/09/27/26-%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%9D%B4%EC%95%BC%E
 
 \*\*라즈베리파이(Raspberry Pi)\*\*는 교육용으로 개발된 초소형 컴퓨터로, 리눅스를 기반으로 한 운영체제(대표적으로 라즈베리안)를 사용합니다. 일반 PC보다 크기는 작지만, 리눅스 시스템의 모든 기능을 갖추고 있어 임베디드 시스템 학습에 매우 적합합니다. 오늘 우리는 라즈베리파이를 활용하여 직접 리눅스 명령어를 배우고 실습해 볼 겁니다.
 
-https://www.youtube.com/watch?v=m29CuMzEV4c
+https://www.youtube.com/watch?v=m29CuMzEV4c   
+
+https://youtu.be/RqD4CwpWHq0
 
 -----
 
