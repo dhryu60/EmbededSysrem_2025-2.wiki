@@ -1,5 +1,7 @@
+공통 프로젝터 소개 : https://youtu.be/OxLZoktyqVo   
 
-https://youtu.be/OxLZoktyqVo
+[임베디드실습.pptx](https://github.com/user-attachments/files/22328947/default.pptx)
+
 
 ### 1. 프로젝트 개요
 
