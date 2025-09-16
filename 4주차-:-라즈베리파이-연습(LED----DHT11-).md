@@ -420,6 +420,7 @@ vcc는 그대로꼽아서 문제되지않지만 gnd는 -연결단자에 꼽아�
 <img width="600" alt="07" src="https://github.com/user-attachments/assets/edda7195-a5ea-4924-ac93-bc36ce0aef15">
 
 
+### 참고   
 [reference](https://intotherealworld.tistory.com/54)
 
 ***
