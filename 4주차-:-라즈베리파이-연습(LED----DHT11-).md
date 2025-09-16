@@ -1,3 +1,5 @@
+# 실습1 : LED
+
 
 ## 목차
 
@@ -271,7 +273,9 @@ while True:
 <img width=500px src="https://github.com/user-attachments/assets/a45e9959-e234-496c-85c7-0719c8e6327d">
 
 * * *
-## raspberrypi 5 dht11 practice
+
+# 실습2 : DHT11
+
 
 ### 실습 환경
 
