@@ -10,7 +10,7 @@
 > 5. [LED 실습 1 GPIO 라이브러리 사용](#led-실습-1-gpio-라이브러리-사용)
 > 6. [LED 실습 2 Pull-up 저항 예시](#led-실습-2-pull-up-저항-예시)
 > 7. [LED 실습 3 Pull-down 저항 예시](#led-실습-3-pull-down-저항-예시)
-> 8. [LED 실습 후기](#led-실습-후기)
+
 
 ## 전기 전자 이론
 
