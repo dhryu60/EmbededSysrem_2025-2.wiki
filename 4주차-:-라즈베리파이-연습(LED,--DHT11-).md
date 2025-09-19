@@ -4,7 +4,7 @@
 ## 목차
 
 > 1. [전기 전자 이론](#전기-전자-이론)
-> 2. [인터페이스 규격](#인터페이스 규격)
+> 2. [인터페이스 규격](#인터페이스-규격)
 > 3. [PCIe (Peripheral Component Interconnect Express)](#pcie-peripheral-component-interconnect-express)
 > 4. [실습 부품 정보](#실습-부품-정보)
 > 5. [LED 실습 1 GPIO 라이브러리 사용](#led-실습-1-gpio-라이브러리-사용)
