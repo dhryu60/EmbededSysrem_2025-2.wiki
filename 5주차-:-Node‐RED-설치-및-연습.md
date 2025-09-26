@@ -1,124 +1,103 @@
 
+## 1\. Node-RED 소개 (Introduction)
 
-- 설치 과정
-1. nodejs 설치
-2. npm으로 node-red 설치
-***
+Node-RED는 **로우 코드(Low-Code) 프로그래밍 환경**으로, 주로 사물인터넷(IoT) 장치, API 및 온라인 서비스를 연결하는 데 사용되는 **시각적 프로그래밍 도구**입니다.
 
-> 첫 시도는 sudo apt-get를 통해 설치했지만 비추천, 이유는 gpio nod를 읽어오지 못함.
+  * **특징:**
+      * **시각적 프로그래밍:** 브라우저 기반 편집기에서 노드(Node)를 끌어다 놓고 와이어(Wire)로 연결하여 프로그램의 흐름(Flow)을 구성합니다. 복잡한 코딩 없이도 애플리케이션을 빠르게 개발할 수 있습니다.
+      * **Flow-Based Programming:** 데이터 메시지가 노드를 통해 전달되면서 처리됩니다.
+      * **Node.js 기반:** 런타임은 Node.js 위에서 실행되어, 클라우드부터 라즈베리파이 같은 경량 하드웨어까지 다양한 환경에서 실행 가능합니다.
+      * **다양한 연동:** MQTT, HTTP, 데이터베이스, 각종 API 등 광범위한 디지털 서비스 및 하드웨어 장치와 쉽게 연결할 수 있습니다.
+      * **대시보드:** `node-red-dashboard` 모듈을 통해 데이터 모니터링 및 장치 제어를 위한 웹 기반 UI를 쉽게 만들 수 있습니다.
 
-> 최신버젼의 nodejs와 node-red 설치를 하려면 [해결과정](#설치-명령어) 참고
+-----
 
-<img width="600" alt="02" src="https://github.com/user-attachments/assets/e79fa86f-0af2-4ad4-a2ee-040d0e6c8bdc">
+## 2\. 라즈베리파이에 Node-RED 설치 (Installation on Raspberry Pi)
 
-> node-red가 설치 된 화면이다. 설치가 완료되면 한번 실행해주자.
+라즈베리파이 OS에는 Node-RED가 기본으로 설치되어 있는 경우가 많지만, 최신 버전 설치 또는 확인을 위해 다음 스크립트 사용을 권장합니다.
 
-- directory 주소창에 ~/.node-red를 작성하면 생성된 node-red 폴더를 볼수있음.
+1.  **Node-RED 설치 스크립트 실행:** 터미널을 열고 다음 명령어를 실행합니다. 이 스크립트는 Node.js와 Node-RED를 설치하고, 필요한 Pi-특정 노드를 설치할지 묻습니다.
 
-<img width="500" alt="666" src="https://github.com/user-attachments/assets/f15ee0da-782e-46e1-8c46-d676d72a61fe">
-<br>
-<img width="500" alt="08" src="https://github.com/user-attachments/assets/b64c251f-c515-4c71-9a51-07ad47973763">
+    ```bash
+    bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
+    ```
 
-> 필요한 node-red 모듈이 설치되면 modules폴더 안에 해당 패키지 이름의 폴더가 생긴다!
+      * 설치 중 나오는 질문("Are you really sure you want to do this?", "Would you like to install the Pi-specific nodes?")에는 \*\*'y'\*\*를 입력하여 진행합니다.
 
-- gpio 모듈 설치를 위해 npm을 사용했다.
-- npm은 노드 패키지 매니저로 nodejs를 설치하면 사용할수있다.
+2.  **부팅 시 자동 시작 설정 (선택 사항):**
 
-<img width="600" alt="05" src="https://github.com/user-attachments/assets/47d30095-84d4-4e9f-a18b-d08f698629cd">
+    ```bash
+    sudo systemctl enable nodered.service
+    ```
 
-> http://127.0.0.1:1880/에 접속해서 node-red 플로우 창을 열었다.
+      * 이 명령을 한 번 실행하면 다음 부팅부터 Node-RED가 자동으로 시작됩니다.
 
-- 명령어 node-red 를 입력하면 서버가 열리고 위 이미지처럼 주소를 알려준다.
-- node-red는 플로우 페이지에서 drag & drop으로 하드웨어 기능을 제어할 수 있다.
+3.  **Node-RED 수동 시작/재시작/중지:**
 
-<img width="600" alt="09" src="https://github.com/user-attachments/assets/42861e4f-d5a9-407f-baf1-53ad629088c0">
+      * 시작: `node-red-start`
+      * 중지: `node-red-stop`
+      * 재시작: `node-red-restart`
 
-- flow page에서 새로운 node를 추가하고 싶다면 햄버거모양의 네비게이션바를 클릭
-- Manage palette (팔레트 관리)에 들어가서 검색하면 됨.
+4.  **Node-RED 편집기 접속:**
 
-## Node-RED GPIO led practice
+      * Node-RED가 실행된 후, 라즈베리파이와 같은 네트워크에 있는 PC의 웹 브라우저에서 다음 주소로 접속합니다.
+        ```
+        http://[라즈베리파이의_IP_주소]:1880
+        ```
+      * 라즈베리파이 자체에서 접속하는 경우: `http://localhost:1880`
 
-<img width="800" alt="13" src="https://github.com/user-attachments/assets/624e0827-cb34-4c67-bbd9-c0bff3315135">
+-----
 
-> 플로우를 위 사진처럼 구현함.
+## 3\. Node-RED 연습 및 예제 (Practice and Examples)
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/3da951f4-f9ff-4a3c-8153-ba3de2616ace">
+### 3.1. 기본 실습: Hello World 출력 (Debug Node 활용)
 
-- 설정방법: inject payload를 booleon type으로 해야 0, 1에 따라 true, false로 불을 켜고 끄는 기능이 잘 동작합니다.
+1.  **Inject 노드 배치:** 팔레트에서 **`inject`** 노드를 중앙 편집 영역으로 드래그합니다.
+2.  **Debug 노드 배치:** 팔레트에서 **`debug`** 노드를 배치합니다.
+3.  **노드 연결:** `inject` 노드의 출력 포트(오른쪽)와 `debug` 노드의 입력 포트(왼쪽)를 마우스로 드래그하여 연결합니다.
+4.  **Inject 노드 설정:**
+      * 노드를 더블클릭합니다.
+      * `Payload` 유형을 \*\*`string`\*\*으로 변경하고, 값에 \*\*`Hello Embedded System!`\*\*을 입력합니다.
+      * `Name`을 **`Start Button`** 등으로 설정합니다.
+5.  **배포 (Deploy):** 오른쪽 상단의 **`Deploy`** 버튼을 클릭하여 플로우를 배포합니다.
+6.  **실행 및 확인:** `inject` 노드 좌측의 사각형 버튼을 클릭하면, 오른쪽 사이드바의 **`디버그`** 탭에 설정한 문자열이 출력되는 것을 확인합니다.
 
-https://github.com/user-attachments/assets/7929d5b2-b341-4cef-998f-b7ea0db7ee28
+### 3.2. 함수 노드 활용: 간단한 데이터 처리
 
-## 오류
+1.  **Inject 노드 추가:** `timestamp`를 출력하는 `inject` 노드를 배치합니다.
+2.  **Function 노드 추가:** 팔레트에서 **`function`** 노드를 배치하고 `inject` 노드와 연결합니다.
+3.  **Function 노드 설정:**
+      * 노드를 더블클릭하고 다음 JavaScript 코드를 작성하여 현재 시간을 읽기 쉬운 형태로 변환합니다.
+        ```javascript
+        var now = new Date(msg.payload);
+        msg.payload = "현재 시간: " + now.toLocaleTimeString();
+        return msg;
+        ```
+4.  **Debug 노드 연결:** `function` 노드의 출력 포트와 새로운 **`debug`** 노드를 연결합니다.
+5.  **배포 및 확인:** 플로우를 배포하고 `inject` 노드를 클릭하면, `디버그` 탭에 변환된 형태의 현재 시간이 출력됩니다.
 
-노드 conetcing 오류가 뜨면 빨간색 점이 찍히면서 0, 또는 1을 출력했을때 아래의 오류가 찍힌다.
+### 3.3. 대시보드 (Dashboard) 예제: 버튼으로 LED 상태 시뮬레이션
 
-```
-14 Oct 02:46:06 - [error] [rpi-gpio out:4f9480a235312ea2] nrgpio python command not running
-```
-오류를 구글에 검색해서 해결법이 적힌 글을 발견!
-[참고글](https://groups.google.com/g/node-red/c/EMkevIN_u08?pli=1)
+1.  **대시보드 노드 설치:**
+      * 오른쪽 상단 메뉴(≡) $\\rightarrow$ `팔레트 관리` $\\rightarrow$ `노드 설치` 탭에서 \*\*`node-red-dashboard`\*\*를 검색하여 설치합니다.
+2.  **UI 노드 배치:**
+      * 팔레트에 생성된 **`dashboard`** 그룹에서 **`button`** 노드와 **`ui_text`** 노드를 배치합니다.
+3.  **플로우 구성:**
+      * `button` $\\rightarrow$ **`change`** 노드 $\\rightarrow$ `ui_text` 노드를 연결합니다.
+4.  **Change 노드 설정:**
+      * `change` 노드를 더블클릭하고, 다음 규칙을 추가합니다.
+          * `msg.payload`를 **`ON`** (또는 `LED ON`)으로 **`set`** 합니다.
+5.  **UI Text 노드 설정:**
+      * `ui_text` 노드를 더블클릭하고, `Group`과 `Tab`을 설정하여 대시보드에 표시될 위치를 지정합니다. `Label`은 **`LED Status`** 등으로 설정합니다.
+6.  **배포 및 대시보드 접속:**
+      * 플로우를 배포합니다.
+      * 웹 브라우저에서 다음 주소로 접속하여 대시보드를 확인합니다.
+        ```
+        http://[라즈베리파이의_IP_주소]:1880/ui
+        ```
+      * 대시보드에서 **버튼**을 클릭하면 **텍스트**가 `ON`으로 바뀌는 것을 확인합니다.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/a6ef4b20-3c0d-4bcf-ad4a-ffa2a90cec78">
+-----
 
-> "sudo apt-get update -y" 또는 "sudo apt-get upgrade -y" 를 사용하지 않았고
-
-### 설치 명령어
-
-```
-bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
-```
-위 명령어로 최신버전의 node-js와 node-red를 설치했더니 gpio노드 정상작동했습니다
-
-[reference1](https://blaxsior-repository.tistory.com/m/285)
-
-[reference2](https://blaxsior-repository.tistory.com/m/283)
-
-* * *
-
-## node-red dht11 practice
-
-
-> dht11 센서 정보를 노드로 불러오기는 실패함. /dev/gimem이 raspberry5에서 호환이안되서...
-
-> exec 노드로 파이썬 가상환경을 실행하고 온습도데이터를 json파싱함.
-
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/a29cd363-c162-43bd-802b-cd8d9917c81c">
-
-> node-red 콘솔에 데이터가 출력되는 모습
-
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/c37ed8d9-1a59-4733-bd0c-dd6762e426da">
-
-> debug 노드에 데이터가 출력되는 모습
-
-### 코드
-
-```
-import time
-import board
-import adafruit_dht
-import json
-
-def read_sensor():
-    try:
-        dhtDevice = adafruit_dht.DHT11(board.D4)
-        temperature_c = dhtDevice.temperature
-        temperature_f = temperature_c * (9 / 5) + 32
-        humidity = dhtDevice.humidity
-        
-        return json.dumps({
-            "temperature_c": round(temperature_c, 1),
-            "temperature_f": round(temperature_f, 1),
-            "humidity": humidity
-        })
-    except RuntimeError as error:
-        return json.dumps({"error": str(error)})
-    except Exception as error:
-        return json.dumps({"error": f"Unexpected error: {str(error)}"})
-    finally:
-        dhtDevice.exit()
-
-print(read_sensor())
-
-```
-
-> 브래드보드를 쓰지 않고 연결, 내부 풀업 저항을 사용함.
+[라즈베리파이4 Node-RED 설치](https://www.youtube.com/watch?v=BWyEHOdsyn8) 영상은 라즈베리파이에 Node-RED를 설치하는 과정을 보여주므로, 강의의 설치 부분에 참고할 수 있습니다.
+http://googleusercontent.com/youtube_content/0
