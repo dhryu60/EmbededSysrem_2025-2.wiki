@@ -16,6 +16,8 @@ Node-RED는 **로우 코드(Low-Code) 프로그래밍 환경**으로, 주로 사
 
 ## 2\. 라즈베리파이에 Node-RED 설치 (Installation on Raspberry Pi)
 
+참고 : https://www.youtube.com/watch?v=BWyEHOdsyn8
+
 라즈베리파이 OS에는 Node-RED가 기본으로 설치되어 있는 경우가 많지만, 최신 버전 설치 또는 확인을 위해 다음 스크립트 사용을 권장합니다.
 
 1.  **Node-RED 설치 스크립트 실행:** 터미널을 열고 다음 명령어를 실행합니다. 이 스크립트는 Node.js와 Node-RED를 설치하고, 필요한 Pi-특정 노드를 설치할지 묻습니다.
