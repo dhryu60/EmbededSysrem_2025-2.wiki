@@ -99,5 +99,4 @@ Node-RED는 **로우 코드(Low-Code) 프로그래밍 환경**으로, 주로 사
 
 -----
 
-[라즈베리파이4 Node-RED 설치](https://www.youtube.com/watch?v=BWyEHOdsyn8) 영상은 라즈베리파이에 Node-RED를 설치하는 과정을 보여주므로, 강의의 설치 부분에 참고할 수 있습니다.
-http://googleusercontent.com/youtube_content/0
+[라즈베리파이4 Node-RED 설치](https://www.youtube.com/watch?v=BWyEHOdsyn8) 
