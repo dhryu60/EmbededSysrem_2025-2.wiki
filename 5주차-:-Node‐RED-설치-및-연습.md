@@ -10,6 +10,8 @@ Node-RED는 **로우 코드(Low-Code) 프로그래밍 환경**으로, 주로 사
       * **다양한 연동:** MQTT, HTTP, 데이터베이스, 각종 API 등 광범위한 디지털 서비스 및 하드웨어 장치와 쉽게 연결할 수 있습니다.
       * **대시보드:** `node-red-dashboard` 모듈을 통해 데이터 모니터링 및 장치 제어를 위한 웹 기반 UI를 쉽게 만들 수 있습니다.
 
+
+참고 : https://youtu.be/kRBf5IxNTRs
 -----
 
 ## 2\. 라즈베리파이에 Node-RED 설치 (Installation on Raspberry Pi)
