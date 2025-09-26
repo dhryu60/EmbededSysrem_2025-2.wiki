@@ -52,6 +52,8 @@ Node-RED는 **로우 코드(Low-Code) 프로그래밍 환경**으로, 주로 사
 
 ### 3.1. 기본 실습: Hello World 출력 (Debug Node 활용)
 
+참고 : https://youtu.be/lXie_30qJqM
+
 1.  **Inject 노드 배치:** 팔레트에서 **`inject`** 노드를 중앙 편집 영역으로 드래그합니다.
 2.  **Debug 노드 배치:** 팔레트에서 **`debug`** 노드를 배치합니다.
 3.  **노드 연결:** `inject` 노드의 출력 포트(오른쪽)와 `debug` 노드의 입력 포트(왼쪽)를 마우스로 드래그하여 연결합니다.
