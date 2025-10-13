@@ -19,7 +19,7 @@ https://youtu.be/si05wBUeXEI
 ## 2.  USB 카메라 설치 및 연동   
 
 1.   
-https://youtu.be/AABDACk6k4k
+https://youtu.be/jGCNdkRE8vY
 
 2.   
 https://youtu.be/ztMIu-MnUNM   
