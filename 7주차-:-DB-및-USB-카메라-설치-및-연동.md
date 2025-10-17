@@ -25,6 +25,6 @@ https://youtu.be/vIGjpyn4crE
 https://youtu.be/JTBzXuMjxLk  
 
 
-## 3. 개인프로젝관련  
+## 3. 개별프로젝관련  
 
 https://youtu.be/qHEqKBiXqYY
