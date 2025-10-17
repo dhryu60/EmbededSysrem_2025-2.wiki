@@ -19,10 +19,10 @@ https://youtu.be/si05wBUeXEI
 ## 2.  USB 카메라 설치 및 연동   
 
 1.   
-https://youtu.be/jGCNdkRE8vY
+https://youtu.be/vIGjpyn4crE
 
 2.   
-https://youtu.be/ztMIu-MnUNM   
+https://youtu.be/JTBzXuMjxLk  
 
 
 ## 3. 개인프로젝관련  
