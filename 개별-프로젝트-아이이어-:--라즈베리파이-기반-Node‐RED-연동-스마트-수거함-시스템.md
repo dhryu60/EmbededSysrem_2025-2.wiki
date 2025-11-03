@@ -28,7 +28,7 @@
 
 ### 3.1. 시스템 구성도
 
-<img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/c03f0141-994f-46d5-8bdf-118960b59301" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/c03f0141-994f-46d5-8bdf-118960b59301" />
 
 
 * **① 센서/게이트웨이 (ESP32):** 로드셀, 미세먼지센서(PM2008), 온습도센서(DHT22) 등의 데이터를 수집하여 Wi-Fi/HTTP/MQTT 프로토콜을 통해 라즈베리파이로 전송합니다.
